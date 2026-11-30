@@ -25,4 +25,4 @@ Source: Tactile Lab is free and open source. Its source (the `App/` folder) and 
 C ABI and engine bindings) are at [theisegoria/tactile](https://github.com/theisegoria/tactile).
 
 ## Licence
-MIT. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Apache License 2.0. See [LICENSE](LICENSE), [NOTICE](NOTICE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Releases before 1 December 2026 were MIT.
